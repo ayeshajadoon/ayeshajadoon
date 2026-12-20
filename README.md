@@ -31,7 +31,7 @@ ChromaDB | Faiss | SQL
 HTML/CSS | Flask | FastAPI  
 
 **Deployment Platforms**  
-Hugging Face Spaces | Vercel | Microsoft Azure  
+Hugging Face Spaces | Vercel | Microsoft Azure | n8n
 
 **AI Techniques**  
 Fine-tuning with Custom Data | Retrieval Augmented Generation (RAG) | Vector Embedding | Neural Network Optimization  | AI Workflows
@@ -56,10 +56,7 @@ Analytical Thinking | Problem-solving | Teamwork | Effective Communication
 
 ## 💼 **Work Experience**
 
-|  | |
-|:---:|:---|
-| <img src="https://colabit.com/logo.png" alt="COLAB IT Solutions Logo" width="150"/>  | **COLAB IT Solutions (Private) Limited** *(May 2025 – Sep 2025)* <br> *AI Researcher – Remote/Pakistan*  <br><br> 🤖 Developed agentic AI workflows and designed an AI-based calling agent for automated dentist appointments. <br> 🌐 Built responsive landing pages and email templates using Vibe Coding, and created CGI video ads leveraging AI tools. <br> 🗺️ Implemented a scalable Google Maps scraper to efficiently extract thousands of business leads. |
-| <img src="https://jadoontechnologies.com/images/jtlogo.png" alt="Jadoon Technologies Logo" width="200"/>  | **Jadoon Technologies LLC** *(Oct 2024 – Jan 2025)* <br> *AI Engineer Intern – Abbottabad, Pakistan*  <br><br> 🛠️ Built and fine-tuned neural networks and ML models, optimizing performance through data preprocessing. <br> 💬 Developed a multilingual AI-powered customer support system for a laptop manufacturer, integrating RAG and tool-calling for efficient query resolution. |
+| <img src="https://jadoontechnologies.com/images/jtlogo.png" alt="Jadoon Technologies Logo" width="200"/>  | **Jadoon Technologies LLC** *(Nov 2024 – May 2026)* <br> *Junior AI Engineer – Abbottabad, Pakistan*  <br><br> 🤖 Developed agentic AI workflows and designed an AI-based calling agent for automated dentist appointments. <br> 💬 Developed a multilingual AI-powered customer support system for a laptop manufacturer, integrating RAG and tool-calling for efficient query resolution. <br> 🌐 Built responsive landing pages and email templates using Vibe Coding, and created CGI video ads leveraging AI tools. <br> 🗺️ Implemented a scalable Google Maps scraper to efficiently extract thousands of business leads. <br> 🛠️ Built and fine-tuned neural networks and ML models, optimizing performance through data preprocessing. |
 
 
 &nbsp;
